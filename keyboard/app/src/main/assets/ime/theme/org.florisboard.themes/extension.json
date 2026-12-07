@@ -1,0 +1,88 @@
+{
+  "$": "ime.extension.theme",
+  "meta": {
+    "id": "org.florisboard.themes",
+    "version": "0.2.0",
+    "title": "Humming default themes",
+    "description": "Default themes (both day and night) for the keyboard UI",
+    "maintainers": [
+      "patrickgold <patrick@patrickgold.dev>",
+      "lm41 <lm41@lm41.xyz>"
+    ],
+    "license": "apache-2.0"
+  },
+  "themes": [
+    {
+      "id": "humming_light",
+      "label": "Humming Light",
+      "authors": [
+        "Humming"
+      ],
+      "isNight": false
+    },
+    {
+      "id": "humming_dark",
+      "label": "Humming Dark",
+      "authors": [
+        "Humming"
+      ],
+      "isNight": true
+    },
+    {
+      "id": "humming_amoled",
+      "label": "Humming AMOLED Black",
+      "authors": [
+        "Humming"
+      ],
+      "isNight": true
+    },
+    {
+      "id": "floris_day",
+      "label": "Humming Day",
+      "authors": [
+        "patrickgold"
+      ],
+      "isNight": false
+    },
+    {
+      "id": "floris_day_borderless",
+      "label": "Humming Day (Borderless)",
+      "authors": [
+        "patrickgold"
+      ],
+      "isNight": false
+    },
+    {
+      "id": "floris_night",
+      "label": "Humming Night",
+      "authors": [
+        "patrickgold"
+      ],
+      "isNight": true
+    },
+    {
+      "id": "floris_night_borderless",
+      "label": "Humming Night (Borderless)",
+      "authors": [
+        "patrickgold"
+      ],
+      "isNight": true
+    },
+    {
+      "id": "floris_pure_night",
+      "label": "Humming Pure Night",
+      "authors": [
+        "serebit"
+      ],
+      "isNight": true
+    },
+    {
+      "id": "floris_pure_night_borderless",
+      "label": "Humming Pure Night (Borderless)",
+      "authors": [
+        "serebit"
+      ],
+      "isNight": true
+    }
+  ]
+}
